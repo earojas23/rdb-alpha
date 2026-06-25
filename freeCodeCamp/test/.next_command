@@ -247,3 +247,13 @@ mv menlo.otf fonts/
 find
 mkdir client
 mkdir client/src
+__vsc_prompt_cmd_original
+touch client/hola.png
+cd cliente
+cd client
+ls --color=auto
+rm hola.png
+ls --color=auto
+clear
+cd ..
+mv index.html client/src/
