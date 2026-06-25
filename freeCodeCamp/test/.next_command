@@ -332,3 +332,7 @@ mv client/assets/images/background.jpg images
 clear
 mkdir images
 rm images/background.jpg
+mkdir images
+clear
+find
+rmdir images/
