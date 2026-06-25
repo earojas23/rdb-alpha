@@ -320,3 +320,5 @@ find
 find -name images
 find -name images
 find -name header.png
+clear
+find -name footer.jpeg
