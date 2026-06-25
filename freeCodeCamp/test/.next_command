@@ -215,3 +215,4 @@ ls --color=auto -l -a
 cd ..
 rm background.jpg
 ls --color=auto -l -a
+cp header.png images/
