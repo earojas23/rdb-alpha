@@ -155,3 +155,4 @@ touch styles.css
 ls --color=auto
 clear
 ls --color=auto -l
+touch index.js
