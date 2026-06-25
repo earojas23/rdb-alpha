@@ -74,3 +74,5 @@ cls
 clear
 ls --color=auto -l
 cd src
+ls --color=auto -l
+pwd
