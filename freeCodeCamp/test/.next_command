@@ -241,3 +241,5 @@ clear
 ls --color=auto -l -a
 mv roboto.woff fonts/
 find
+clear
+mv lato.ttf fonts/
