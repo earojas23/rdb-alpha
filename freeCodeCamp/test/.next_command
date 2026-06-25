@@ -257,3 +257,4 @@ ls --color=auto
 clear
 cd ..
 mv index.html client/src/
+find
