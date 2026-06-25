@@ -204,3 +204,13 @@ clear
 cd images/
 cd ..
 ls --color=auto -l -a
+cd images/
+rm background.jpg
+ls --color=auto -l -a
+cd ..
+ls --color=auto -l -a
+cp background.jpg images/
+cd images/
+ls --color=auto -l -a
+cd ..
+rm background.jpg
