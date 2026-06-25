@@ -82,3 +82,5 @@ ls --color=auto -l
 ls --color=auto
 more index.js
 cd ..
+pwd
+cd ..
