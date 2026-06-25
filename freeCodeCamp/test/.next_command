@@ -325,3 +325,5 @@ find -name footer.jpeg
 mv /images/footer.jpeg client/assets/images/
 mv images/footer.jpeg client/assets/images/
 find
+mv images/background.jpg client/assets/images
+rmdir images
