@@ -203,3 +203,4 @@ ls --color=auto -l -a
 clear
 cd images/
 cd ..
+ls --color=auto -l -a
