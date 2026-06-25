@@ -312,3 +312,6 @@ mv header.png ..
 ls --color=auto
 cd ..
 ls --color=auto
+find
+find client/assets/images
+find -name images
