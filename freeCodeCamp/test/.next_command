@@ -221,3 +221,4 @@ cd images/
 ls --color=auto -l -a
 cd ..
 ls --color=auto -l -a
+rm header.png
