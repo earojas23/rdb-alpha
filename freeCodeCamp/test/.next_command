@@ -214,3 +214,4 @@ cd images/
 ls --color=auto -l -a
 cd ..
 rm background.jpg
+ls --color=auto -l -a
