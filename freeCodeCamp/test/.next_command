@@ -142,3 +142,4 @@ ls --color=auto -l
 clear
 mkdir website
 ls --color=auto -l
+cd website/
