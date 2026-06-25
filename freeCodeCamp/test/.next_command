@@ -226,3 +226,5 @@ __vsc_prompt_cmd_original
 ls --color=auto -l -a
 rm footer.jpeg
 ls --color=auto -l -a
+__vsc_prompt_cmd_original
+mv roboto.font roboto.woff
