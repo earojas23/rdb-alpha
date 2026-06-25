@@ -275,3 +275,4 @@ find -name src
 find -name images
 clear
 find
+cd client/
