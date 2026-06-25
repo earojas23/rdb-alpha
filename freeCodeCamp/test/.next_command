@@ -336,3 +336,5 @@ mkdir images
 clear
 find
 rmdir images/
+find
+ls --color=auto -l -a
