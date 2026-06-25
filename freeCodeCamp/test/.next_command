@@ -72,3 +72,4 @@ ls --color=auto -l
 more LICENSE-MIT
 cls
 clear
+ls --color=auto -l
