@@ -76,3 +76,6 @@ ls --color=auto -l
 cd src
 ls --color=auto -l
 pwd
+/
+pwd
+ls --color=auto -l
