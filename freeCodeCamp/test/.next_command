@@ -229,3 +229,4 @@ ls --color=auto -l -a
 __vsc_prompt_cmd_original
 mv roboto.font roboto.woff
 ls --color=auto -l -a
+mv lato.font lato.ttf
