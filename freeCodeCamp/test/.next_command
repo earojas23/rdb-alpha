@@ -340,3 +340,5 @@ find
 ls --color=auto -l -a
 find
 mkdir client/assets/icons
+find
+mv CodeAlly.svg client/assets/icons
