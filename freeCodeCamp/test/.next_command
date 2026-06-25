@@ -338,3 +338,5 @@ find
 rmdir images/
 find
 ls --color=auto -l -a
+find
+mkdir client/assets/icons
