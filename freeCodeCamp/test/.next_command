@@ -276,3 +276,4 @@ find -name images
 clear
 find
 cd client/
+mkdir assets
