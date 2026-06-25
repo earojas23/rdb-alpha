@@ -222,3 +222,6 @@ ls --color=auto -l -a
 cd ..
 ls --color=auto -l -a
 rm header.png
+__vsc_prompt_cmd_original
+ls --color=auto -l -a
+rm footer.jpeg
