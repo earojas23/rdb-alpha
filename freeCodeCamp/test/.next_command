@@ -327,3 +327,8 @@ mv images/footer.jpeg client/assets/images/
 find
 mv images/background.jpg client/assets/images
 rmdir images
+mkdir images
+mv client/assets/images/background.jpg images
+clear
+mkdir images
+rm images/background.jpg
