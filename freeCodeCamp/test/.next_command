@@ -79,3 +79,5 @@ pwd
 /
 pwd
 ls --color=auto -l
+ls --color=auto
+more index.js
