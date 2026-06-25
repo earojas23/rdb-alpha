@@ -177,3 +177,5 @@ clear
 ls --color=auto
 ls --color=auto -a
 cd .
+clear
+touch background.jpg
