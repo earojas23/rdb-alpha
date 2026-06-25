@@ -311,3 +311,4 @@ mv header.png website/
 mv header.png ..
 ls --color=auto
 cd ..
+ls --color=auto
