@@ -306,3 +306,6 @@ cd assets/images/
 cd ../../..
 cd images/
 ls --color=auto
+pwd
+mv header.png website/
+mv header.png ..
