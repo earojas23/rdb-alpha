@@ -216,3 +216,4 @@ cd ..
 rm background.jpg
 ls --color=auto -l -a
 cp header.png images/
+cp footer.jpeg images/
